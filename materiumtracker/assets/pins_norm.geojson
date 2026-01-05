@@ -1,0 +1,236 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #01"},
+    "geometry":{"type":"Point","coordinates":[55.5, 48.3]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #02"},
+    "geometry":{"type":"Point","coordinates":[27.3, 72]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #03"},
+    "geometry":{"type":"Point","coordinates":[34.8, 76.3]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #04"},
+    "geometry":{"type":"Point","coordinates":[46.1, 72]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #05"},
+    "geometry":{"type":"Point","coordinates":[73.5, 74.7]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #06"},
+    "geometry":{"type":"Point","coordinates":[65.5, 74]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #07"},
+    "geometry":{"type":"Point","coordinates":[35.7, 55.8]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #08"},
+    "geometry":{"type":"Point","coordinates":[77.6, 66.1]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #09"},
+    "geometry":{"type":"Point","coordinates":[13.5, 27.4]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #10"},
+    "geometry":{"type":"Point","coordinates":[18.2, 50.8]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #11"},
+    "geometry":{"type":"Point","coordinates":[23.5, 20.6]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #12"},
+    "geometry":{"type":"Point","coordinates":[31.5, 20]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #13"},
+    "geometry":{"type":"Point","coordinates":[45, 24.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #14"},
+    "geometry":{"type":"Point","coordinates":[57, 22.6]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #15"},
+    "geometry":{"type":"Point","coordinates":[58.85, 28.6]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #16"},
+    "geometry":{"type":"Point","coordinates":[75, 34.4]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #17"},
+    "geometry":{"type":"Point","coordinates":[20.6, 68]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #18"},
+    "geometry":{"type":"Point","coordinates":[40.5, 57.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #19"},
+    "geometry":{"type":"Point","coordinates":[40.5, 58]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"mask_shard","name":"Mask Shard #20"},
+    "geometry":{"type":"Point","coordinates":[42, 58]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #01"},
+    "geometry":{"type":"Point","coordinates":[34.4, 38]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #02"},
+    "geometry":{"type":"Point","coordinates":[21.2, 43]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #03"},
+    "geometry":{"type":"Point","coordinates":[42.5, 11.7]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #04"},
+    "geometry":{"type":"Point","coordinates":[27.5, 77.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #05"},
+    "geometry":{"type":"Point","coordinates":[28.5, 69.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #06"},
+    "geometry":{"type":"Point","coordinates":[50.3, 77.3]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #07"},
+    "geometry":{"type":"Point","coordinates":[61.4, 77]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #08"},
+    "geometry":{"type":"Point","coordinates":[53.3, 44.4]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #09"},
+    "geometry":{"type":"Point","coordinates":[46.25, 43.6]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #10"},
+    "geometry":{"type":"Point","coordinates":[42.3, 59.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #11"},
+    "geometry":{"type":"Point","coordinates":[49.5, 35.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #12"},
+    "geometry":{"type":"Point","coordinates":[51, 29.6]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #13"},
+    "geometry":{"type":"Point","coordinates":[64.5, 51.6]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #14"},
+    "geometry":{"type":"Point","coordinates":[45.9, 36.8]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #15"},
+    "geometry":{"type":"Point","coordinates":[29.8, 41.7]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #16"},
+    "geometry":{"type":"Point","coordinates":[27.5, 26.3]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #17"},
+    "geometry":{"type":"Point","coordinates":[50.3, 20.3]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"spool_fragment","name":"Spool Fragment #18"},
+    "geometry":{"type":"Point","coordinates":[57, 22]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #01"},
+    "geometry":{"type":"Point","coordinates":[52, 19]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #02"},
+    "geometry":{"type":"Point","coordinates":[55, 56]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #03"},
+    "geometry":{"type":"Point","coordinates":[59.5, 39]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #04"},
+    "geometry":{"type":"Point","coordinates":[72.2, 32.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #05"},
+    "geometry":{"type":"Point","coordinates":[31.3, 29.2]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #06"},
+    "geometry":{"type":"Point","coordinates":[16.6, 41.1]}},
+
+    { "type":"Feature",
+        "properties":{"kind":"memory_locket","name":"Memory Locket #07"},
+        "geometry":{"type":"Point","coordinates":[55, 32.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #08"},
+    "geometry":{"type":"Point","coordinates":[42.5, 58]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #09"},
+    "geometry":{"type":"Point","coordinates":[51.9, 59.3]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #10"},
+    "geometry":{"type":"Point","coordinates":[42.5, 40]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #11"},
+    "geometry":{"type":"Point","coordinates":[61, 26.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #12"},
+    "geometry":{"type":"Point","coordinates":[23.4, 51.8]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #13"},
+    "geometry":{"type":"Point","coordinates":[17.4, 69.8]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #14"},
+    "geometry":{"type":"Point","coordinates":[28.4, 71.5]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #15"},
+    "geometry":{"type":"Point","coordinates":[42, 60]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #16"},
+    "geometry":{"type":"Point","coordinates":[59, 67]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #17"},
+    "geometry":{"type":"Point","coordinates":[73.6, 63.7]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #18"},
+    "geometry":{"type":"Point","coordinates":[36.5, 64]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #19"},
+    "geometry":{"type":"Point","coordinates":[65, 68]}},
+
+    { "type":"Feature",
+    "properties":{"kind":"memory_locket","name":"Memory Locket #20"},
+    "geometry":{"type":"Point","coordinates":[49.9, 83]}}
+  ]
+}

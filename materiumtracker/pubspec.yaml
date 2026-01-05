@@ -1,0 +1,38 @@
+name: silksong_materium_tracker
+description: Hollow Knight Silksong Materium Tracker
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.2
+  shared_preferences: ^2.2.2
+  cached_network_image: ^3.3.0
+  excel: ^2.1.0  # Versión anterior más estable
+  path_provider: ^2.1.1
+  provider: ^6.0.5
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/materium_data.xlsx  # Específicamente tu archivo Excel
+    - assets/data/hunters_journal.json
+    - assets/map_base.png
+    - assets/icons/
+    - assets/pins_norm.geojson
+    - assets/icons/ic_memory_locket.png
+    - assets/icons/ic_mask_shard.png
+    - assets/icons/ic_spool_fragment.png
